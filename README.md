@@ -3,13 +3,11 @@
 把飞书网页版 messenger（`https://h0neu1oaum5.feishu.cn/next/messenger/`）封装成一个轻量的 Windows 桌面应用。只保留需要的侧栏入口，其余入口自动隐藏；自带消息提示音、托盘闪烁提醒、开机自启、全局快捷键等能力。
 
 - 体积小（约 5 MB 的可执行文件 + 160 KB 的 `WebView2Loader.dll`），内存占用远低于 Electron
-- 基于 [Tauri v2](https://tauri.app/)（Rust + 系统 WebView2），登录态与网页版完全一致，扫码一次长期保持 
+- 基于 [Tauri v2](https://tauri.app/)（Rust + 系统 WebView2），登录态与网页版完全一致，扫码一次长期保持
 
 ## 截图
 
 ![飞书精简版界面](assets/screenshot.png)
-
-> 上图为程序绘制的界面示意图；正式发布时可替换为真实截图（保持路径 `assets/screenshot.png`）。
 
 ## 系统要求
 
