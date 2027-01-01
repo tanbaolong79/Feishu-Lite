@@ -7,7 +7,7 @@
 
 ## 截图
 
-![飞书精简版界面](assets/screenshot.png?v=2)
+![飞书精简版界面](https://raw.githubusercontent.com/tanbaolong79/Feishu-Lite/83c09feb57473349a1c918363710c85847dd02b7/assets/screenshot.png)
 
 ## 系统要求
 
