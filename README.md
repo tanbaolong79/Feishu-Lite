@@ -7,7 +7,7 @@
 
 ## 截图
 
-![飞书精简版界面](assets/screenshot.png)
+![飞书精简版界面](assets/screenshot.png?v=2)
 
 ## 系统要求
 
