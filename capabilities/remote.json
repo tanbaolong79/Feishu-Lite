@@ -1,0 +1,9 @@
+{
+  "identifier": "remote-feishu",
+  "description": "允许飞书网页里的精简版设置弹窗调用清理缓存命令",
+  "windows": ["main"],
+  "remote": {
+    "urls": ["https://*.feishu.cn", "https://*.larksuite.com"]
+  },
+  "permissions": ["allow-clear-cache", "allow-notify-unread", "allow-lite-log"]
+}
